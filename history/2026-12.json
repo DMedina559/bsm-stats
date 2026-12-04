@@ -181,6 +181,97 @@
           "total": 3532
         }
       }
+    },
+    "2026-12-04": {
+      "collected_at": "2026-12-04T14:44:29.567051Z",
+      "projects": {
+        "bedrock-server-manager": {
+          "sources": {
+            "docker": {
+              "count": 36402,
+              "decreased": false,
+              "identity": {
+                "kind": "docker",
+                "repository": "dmedina559/bedrock-server-manager"
+              },
+              "sampled_at": "2026-12-04T14:44:29.567051Z",
+              "status": "fresh"
+            },
+            "ghcr": {
+              "count": 3585,
+              "decreased": false,
+              "identity": {
+                "kind": "ghcr",
+                "owner": "DMedina559",
+                "package": "bedrock-server-manager",
+                "repository": "bedrock-server-manager"
+              },
+              "sampled_at": "2026-12-04T14:44:29.567051Z",
+              "status": "fresh"
+            },
+            "pypi": {
+              "count": 84643,
+              "decreased": false,
+              "identity": {
+                "kind": "pypi",
+                "package": "bedrock-server-manager"
+              },
+              "sampled_at": "2026-12-04T14:44:29.567051Z",
+              "status": "fresh"
+            }
+          },
+          "status": "fresh",
+          "total": 124630
+        },
+        "bsm-api-client": {
+          "sources": {
+            "pypi": {
+              "count": 21994,
+              "decreased": false,
+              "identity": {
+                "kind": "pypi",
+                "package": "bsm-api-client"
+              },
+              "sampled_at": "2026-12-04T14:44:29.567051Z",
+              "status": "fresh"
+            }
+          },
+          "status": "fresh",
+          "total": 21994
+        },
+        "bsm-cli": {
+          "sources": {
+            "pypi": {
+              "count": 5370,
+              "decreased": false,
+              "identity": {
+                "kind": "pypi",
+                "package": "bsm-cli"
+              },
+              "sampled_at": "2026-12-04T14:44:29.567051Z",
+              "status": "fresh"
+            }
+          },
+          "status": "fresh",
+          "total": 5370
+        },
+        "bsm-test-utils": {
+          "sources": {
+            "pypi": {
+              "count": 3564,
+              "decreased": false,
+              "identity": {
+                "kind": "pypi",
+                "package": "bsm-test-utils"
+              },
+              "sampled_at": "2026-12-04T14:44:29.567051Z",
+              "status": "fresh"
+            }
+          },
+          "status": "fresh",
+          "total": 3564
+        }
+      }
     }
   },
   "schema_version": 1
