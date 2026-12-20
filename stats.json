@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-19T11:56:49.327260Z",
+  "collected_at": "2026-12-20T12:04:34.112855Z",
   "history": [
     "history/2026-10.json",
     "history/2026-11.json",
@@ -9,9 +9,9 @@
   "projects": {
     "bedrock-server-manager": {
       "growth": {
-        "daily": 870,
+        "daily": 1082,
         "monthly": null,
-        "weekly": 4342
+        "weekly": 4295
       },
       "milestones": {
         "next": 250000,
@@ -20,9 +20,9 @@
       "name": "Bedrock Server Manager",
       "sources": {
         "docker": {
-          "attempted_at": "2026-12-19T11:56:49.327260Z",
+          "attempted_at": "2026-12-20T12:04:34.112855Z",
           "basis": "provider_lifetime",
-          "count": 45352,
+          "count": 46262,
           "decreased": false,
           "error": null,
           "identity": {
@@ -30,13 +30,13 @@
             "repository": "dmedina559/bedrock-server-manager"
           },
           "label": "Docker Hub pulls",
-          "sampled_at": "2026-12-19T11:56:49.327260Z",
+          "sampled_at": "2026-12-20T12:04:34.112855Z",
           "status": "fresh"
         },
         "ghcr": {
-          "attempted_at": "2026-12-19T11:56:49.327260Z",
+          "attempted_at": "2026-12-20T12:04:34.112855Z",
           "basis": "provider_lifetime",
-          "count": 3847,
+          "count": 3864,
           "decreased": false,
           "error": null,
           "identity": {
@@ -46,13 +46,13 @@
             "repository": "bedrock-server-manager"
           },
           "label": "GHCR downloads",
-          "sampled_at": "2026-12-19T11:56:49.327260Z",
+          "sampled_at": "2026-12-20T12:04:34.112855Z",
           "status": "fresh"
         },
         "pypi": {
-          "attempted_at": "2026-12-19T11:56:49.327260Z",
+          "attempted_at": "2026-12-20T12:04:34.112855Z",
           "basis": "provider_lifetime",
-          "count": 87945,
+          "count": 88100,
           "decreased": false,
           "error": null,
           "identity": {
@@ -60,19 +60,19 @@
             "package": "bedrock-server-manager"
           },
           "label": "PyPI downloads",
-          "sampled_at": "2026-12-19T11:56:49.327260Z",
+          "sampled_at": "2026-12-20T12:04:34.112855Z",
           "status": "fresh"
         }
       },
       "status": "fresh",
-      "total": 137144,
+      "total": 138226,
       "url": "https://github.com/DMedina559/bedrock-server-manager"
     },
     "bsm-api-client": {
       "growth": {
-        "daily": 128,
+        "daily": 37,
         "monthly": null,
-        "weekly": 715
+        "weekly": 508
       },
       "milestones": {
         "next": 25000,
@@ -81,9 +81,9 @@
       "name": "BSM API Client",
       "sources": {
         "pypi": {
-          "attempted_at": "2026-12-19T11:56:49.327260Z",
+          "attempted_at": "2026-12-20T12:04:34.112855Z",
           "basis": "provider_lifetime",
-          "count": 24307,
+          "count": 24344,
           "decreased": false,
           "error": null,
           "identity": {
@@ -91,19 +91,19 @@
             "package": "bsm-api-client"
           },
           "label": "PyPI downloads",
-          "sampled_at": "2026-12-19T11:56:49.327260Z",
+          "sampled_at": "2026-12-20T12:04:34.112855Z",
           "status": "fresh"
         }
       },
       "status": "fresh",
-      "total": 24307,
+      "total": 24344,
       "url": "https://github.com/DMedina559/bsm-api-client"
     },
     "bsm-cli": {
       "growth": {
-        "daily": 63,
+        "daily": 22,
         "monthly": null,
-        "weekly": 362
+        "weekly": 278
       },
       "milestones": {
         "next": 10000,
@@ -112,9 +112,9 @@
       "name": "BSM CLI",
       "sources": {
         "pypi": {
-          "attempted_at": "2026-12-19T11:56:49.327260Z",
+          "attempted_at": "2026-12-20T12:04:34.112855Z",
           "basis": "provider_lifetime",
-          "count": 6634,
+          "count": 6656,
           "decreased": false,
           "error": null,
           "identity": {
@@ -122,19 +122,19 @@
             "package": "bsm-cli"
           },
           "label": "PyPI downloads",
-          "sampled_at": "2026-12-19T11:56:49.327260Z",
+          "sampled_at": "2026-12-20T12:04:34.112855Z",
           "status": "fresh"
         }
       },
       "status": "fresh",
-      "total": 6634,
+      "total": 6656,
       "url": "https://github.com/DMedina559/bsm-cli"
     },
     "bsm-test-utils": {
       "growth": {
-        "daily": 23,
+        "daily": 17,
         "monthly": null,
-        "weekly": 180
+        "weekly": 137
       },
       "milestones": {
         "next": 5000,
@@ -143,9 +143,9 @@
       "name": "BSM Test Utilities",
       "sources": {
         "pypi": {
-          "attempted_at": "2026-12-19T11:56:49.327260Z",
+          "attempted_at": "2026-12-20T12:04:34.112855Z",
           "basis": "provider_lifetime",
-          "count": 3955,
+          "count": 3972,
           "decreased": false,
           "error": null,
           "identity": {
@@ -153,12 +153,12 @@
             "package": "bsm-test-utils"
           },
           "label": "PyPI downloads",
-          "sampled_at": "2026-12-19T11:56:49.327260Z",
+          "sampled_at": "2026-12-20T12:04:34.112855Z",
           "status": "fresh"
         }
       },
       "status": "fresh",
-      "total": 3955,
+      "total": 3972,
       "url": "https://github.com/DMedina559/bsm-test-utils"
     }
   },
