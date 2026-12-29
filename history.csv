@@ -437,3 +437,9 @@ date,project,source,count,status,sampled_at,decreased
 2026-12-28,bsm-api-client,pypi,24850,fresh,2026-12-28T16:28:50.306699Z,False
 2026-12-28,bsm-cli,pypi,7001,fresh,2026-12-28T16:28:50.306699Z,False
 2026-12-28,bsm-test-utils,pypi,4173,fresh,2026-12-28T16:28:50.306699Z,False
+2026-12-29,bedrock-server-manager,docker,48740,fresh,2026-12-29T14:56:48.675411Z,False
+2026-12-29,bedrock-server-manager,ghcr,4058,fresh,2026-12-29T14:56:48.675411Z,False
+2026-12-29,bedrock-server-manager,pypi,90946,fresh,2026-12-29T14:56:48.675411Z,False
+2026-12-29,bsm-api-client,pypi,24879,fresh,2026-12-29T14:56:48.675411Z,False
+2026-12-29,bsm-cli,pypi,7021,fresh,2026-12-29T14:56:48.675411Z,False
+2026-12-29,bsm-test-utils,pypi,4217,fresh,2026-12-29T14:56:48.675411Z,False
